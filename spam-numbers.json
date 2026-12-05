@@ -1,0 +1,14 @@
+{
+  "count": 17302,
+  "sha256": "17b03047652d32f1fbe17ce19708eb50ca802d85b27e7d98238178550c37245d",
+  "generated_at": "2026-12-05T04:31:30Z",
+  "window_days": 90,
+  "min_reports": 3,
+  "days_covered": 90,
+  "first_day": "2026-09-06",
+  "last_day": "2026-12-04",
+  "complaints_in_window": 598924,
+  "reported_numbers": 0,
+  "source": "FTC Do Not Call Reported Calls Data (api.ftc.gov/v0/dnc-complaints), plus numbers reported from the SpamBlock app by this repository's owner",
+  "note": "Complaint data is reported by consumers and is not verified by the FTC."
+}
